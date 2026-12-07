@@ -25,6 +25,9 @@
     --shadow-sm: 0 2px 8px rgba(0, 212, 255, 0.1);
     --shadow-md: 0 4px 16px rgba(0, 212, 255, 0.15);
     --shadow-lg: 0 8px 32px rgba(0, 212, 255, 0.2);
+
+    /* Layout */
+    --nav-height: 71px;
     
     /* Typography */
     --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -62,7 +65,7 @@ body {
    =========================== */
 .lang-toggle {
     position: fixed;
-    top: 20px;
+    top: calc((var(--nav-height) - 36px) / 2);
     right: 20px;
     z-index: 1001;
     display: inline-flex;
@@ -105,6 +108,7 @@ body[dir="rtl"] .lang-toggle {
    NAVIGATION
    =========================== */
 .navbar {
+    min-height: var(--nav-height);
     background-color: rgba(10, 14, 39, 0.95);
     backdrop-filter: blur(10px);
     position: fixed;
@@ -1087,7 +1091,7 @@ section {
     }
 
     .lang-toggle {
-        top: 16px;
+        top: calc((var(--nav-height) - 29px) / 2);
         right: 12px;
         min-height: 29px;
         padding: 0 14px;
