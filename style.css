@@ -65,14 +65,22 @@ body {
     top: 20px;
     right: 20px;
     z-index: 1001;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
     background: var(--gradient-1);
     color: var(--text-primary);
     border: none;
-    padding: 10px 20px;
+    padding: 0 20px;
     border-radius: 25px;
     cursor: pointer;
     font-weight: 600;
     font-size: 0.9rem;
+    line-height: 1;
+    text-align: center;
+    text-indent: 0;
+    box-sizing: border-box;
     box-shadow: var(--shadow-md);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
@@ -1081,7 +1089,8 @@ section {
     .lang-toggle {
         top: 16px;
         right: 12px;
-        padding: 7px 14px;
+        min-height: 29px;
+        padding: 0 14px;
         font-size: 0.8rem;
     }
 
