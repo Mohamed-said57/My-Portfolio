@@ -8,7 +8,7 @@
 }
 
 :root {
-    /* Color Scheme - Dark Theme with ML/Data Science Blue Accents */
+    /* Color Scheme - Dark Theme with Blue Accents */
     --primary-color: #00d4ff;
     --secondary-color: #0066ff;
     --accent-color: #00ffc8;
@@ -1092,3 +1092,17 @@ body[dir="rtl"] .education-item {
 body[dir="rtl"] .hero-buttons {
     flex-direction: row-reverse;
 }
+
+/* Skills list (plain list, no percentage bars) */
+.skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.skill-list li {
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+.skill-list li:last-child { border-bottom: none; }
